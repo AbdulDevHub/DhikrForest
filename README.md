@@ -1,10 +1,10 @@
 # 🌳 DhikrForest: Dhikr Counter & Digital Tasbih That Plants Trees in Jannah
 
-[<img src="Screenshot.png" alt="DhikrForest screenshot: a counter panel beside a moonlit garden of trees along a river flowing from a palace" width="100%">](https://dhikrforest.netlify.app/)
+[<img src=".github/readme-header.webp" alt="DhikrForest screenshot: a counter panel beside a moonlit garden of trees along a river flowing from a palace" width="100%">](https://dhikrforest.netlify.app/)
 
-[![Live Site](https://img.shields.io/badge/open-the%20app-2ea44f?style=for-the-badge)](https://dhikrforest.netlify.app/)
-![PWA](https://img.shields.io/badge/PWA-installable%20%26%20offline-5a0fc8?style=for-the-badge)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/open-the%20app.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=ri:LuGlobe"><img src="https://shieldcn.dev/badge/open-the%20app.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=ri:LuGlobe" alt="Live Site"></picture>](https://dhikrforest.netlify.app/)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/PWA-installable%20%26%20offline.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=pwa"><img src="https://shieldcn.dev/badge/PWA-installable%20%26%20offline.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=pwa" alt="PWA"></picture>
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/license-MIT.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=ri:LuScale"><img src="https://shieldcn.dev/badge/license-MIT.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=ri:LuScale" alt="License: MIT"></picture>](LICENSE)
 
 ---
 
