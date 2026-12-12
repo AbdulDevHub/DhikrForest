@@ -1,14 +1,10 @@
 # 🌳 DhikrForest: Dhikr Counter & Digital Tasbih That Plants Trees in Jannah
 
-[![Live app](https://img.shields.io/badge/open-dhikrforest.netlify.app-22a34a?style=flat-square)](https://dhikrforest.netlify.app/)
-[![PWA](https://img.shields.io/badge/PWA-installable%20%26%20offline-5a0fc8?style=flat-square)](https://dhikrforest.netlify.app/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-f5c842?style=flat-square)](LICENSE)
+[<img src="Screenshot.png" alt="DhikrForest screenshot: a counter panel beside a moonlit garden of trees along a river flowing from a palace" width="100%">](https://dhikrforest.netlify.app/)
 
-**DhikrForest** is a free, offline-first **dhikr counter** (digital tasbih / tasbeeh counter) for Muslims. Every time you say *Subḥānallāhi wa biḥamdihī* and tap, a tree is planted in your personal forest, a living picture of the trees promised in Jannah.
-
-**▶ Use it now: [dhikrforest.netlify.app](https://dhikrforest.netlify.app/)** (no sign-up, works on phone and desktop, installs as an app)
-
-![DhikrForest screenshot: a counter panel beside a moonlit garden of trees along a river flowing from a palace](Screenshot.png)
+[![Live Site](https://img.shields.io/badge/open-the%20app-2ea44f?style=for-the-badge)](https://dhikrforest.netlify.app/)
+![PWA](https://img.shields.io/badge/PWA-installable%20%26%20offline-5a0fc8?style=for-the-badge)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 
 ---
 
@@ -16,17 +12,13 @@
 
 DhikrForest is a counter for remembrance of Allah that you can see. Each tap is one dhikr, and each dhikr plants a tree in a forest that keeps growing page after page. It runs entirely in the browser and keeps working with no internet connection, so it can be used anywhere, like a tasbih in your pocket. If you choose to sign in, your trees also count toward a shared leaderboard. The server checks every update so nobody can fake a score. The app is free and open source, made as an ongoing charity (sadaqah jariyah).
 
-## ✨ Why
+There is no sign-up. It works on phone and desktop, and installs as an app.
 
-> The Prophet ﷺ said: *"Whoever says Subḥānallāhil-ʿAẓīm wa biḥamdihī, a palm tree is planted for him in Paradise."*
-> Jāmiʿ at-Tirmidhī 3464
+**Contents** | <a href="#-features"><kbd>✨ Features</kbd></a> <a href="#-why"><kbd>🌱 Why</kbd></a> <a href="#️-how-the-anti-cheat-works"><kbd>⚖️ Anti-Cheat</kbd></a> <a href="#-intention"><kbd>🤲 Intention</kbd></a> <a href="#-development"><kbd>🚀 Development</kbd></a> <a href="#-project-structure"><kbd>📁 Structure</kbd></a>
 
-> He ﷺ passed by Abū Hurayrah while he was planting and said: *"Shall I not guide you to plants better than this? Say SubḥānAllāh, wal-ḥamdu lillāh, wa lā ilāha illallāh, wallāhu akbar. For each one, a tree will be planted for you in Paradise."*
-> Sunan Ibn Mājah 3807
+---
 
-DhikrForest turns that promise into something you can see grow, one remembrance at a time. It is built as a **sadaqah jariyah**: free forever, open source, no ads.
-
-## 🖥️ Features
+## ✨ Features
 
 | | Feature | Details |
 | --- | --- | --- |
@@ -41,11 +33,35 @@ DhikrForest turns that promise into something you can see grow, one remembrance 
 | 🌅 | **Sky themes** | Dawn, day and night skies follow your clock (or pick one) |
 | 📖 | **Hadith references** | The sources behind each dhikr, inside the app |
 
-## 🛡️ How the anti-cheat works
+---
+
+## 🌱 Why
+
+> The Prophet ﷺ said: *"Whoever says Subḥānallāhil-ʿAẓīm wa biḥamdihī, a palm tree is planted for him in Paradise."*
+> Jāmiʿ at-Tirmidhī 3464
+
+> He ﷺ passed by Abū Hurayrah while he was planting and said: *"Shall I not guide you to plants better than this? Say SubḥānAllāh, wal-ḥamdu lillāh, wa lā ilāha illallāh, wallāhu akbar. For each one, a tree will be planted for you in Paradise."*
+> Sunan Ibn Mājah 3807
+
+DhikrForest turns that promise into something you can see grow, one remembrance at a time. It is built as a **sadaqah jariyah**: free forever, open source, no ads.
+
+---
+
+## ⚖️ How the Anti-Cheat Works
 
 - **Input:** auto-repeat keys are ignored (holding Enter/Space plants once), untrusted script events are dropped, and taps are capped at a human pace.
 - **Local data:** the forest is stored as a signed blob. Edits made in DevTools are detected on reload, and the last verified copy is restored.
 - **Leaderboard:** [`firestore.rules`](firestore.rules) only accepts increments a human could make since the last sync (server clock), at most 5,000 per write. Laylatul Qadr can be switched on once per 300 days for at most 14 hours. Trees planted before signing in never count.
+
+---
+
+## 🤲 Intention
+
+This is a gentle aid for the heart, not a replacement for sincerity, focus or presence in worship. The count is a reminder; only Allah knows and rewards what is accepted.
+
+*"And your Lord is not forgetful."* (Maryam 19:64)
+
+---
 
 ## 🚀 Development
 
@@ -61,7 +77,13 @@ pnpm test:rules   # Firestore security-rule tests (needs Java 21+ for the emulat
 
 Firebase project: `dhikrforest` (Auth with Google, Firestore). Deploy rules with `npx firebase deploy --only firestore`.
 
-## 📁 Project structure
+### Tech Stack
+
+React, TypeScript and Vite, with Firebase Auth and Firestore for the optional leaderboard. Built with Claude Code.
+
+---
+
+## 📁 Project Structure
 
 ```
 src/
@@ -80,15 +102,13 @@ firestore.rules             # Server-side anti-cheat
 tests/                      # Rules tests
 ```
 
+---
+
 ## 🤝 Contributing
 
 Ideas, translations (Arabic, Urdu, Indonesian, Turkish, French…) and bug reports are very welcome. Open an issue or a pull request. If you share the app with someone, may you share in the reward of every dhikr it inspires.
 
-## 🤲 Intention
-
-This is a gentle aid for the heart, not a replacement for sincerity, focus or presence in worship. The count is a reminder; only Allah knows and rewards what is accepted.
-
-*"And your Lord is not forgetful."* (Maryam 19:64)
+---
 
 ## 📄 License
 
